@@ -1,0 +1,19 @@
+﻿ID_Costo,Categoria,Servicio,ID_Especialidad,Precio_MXN,Duracion_Min,Incluye,Forma_Pago,Requiere_Cita,Observaciones
+COS001,Consulta,Medicina General,ESP001,650,30,Valoración médica y receta si aplica,"Efectivo, Tarjeta, Transferencia",Sí,Primera consulta o seguimiento
+COS002,Consulta,Cardiología,ESP002,950,45,Consulta especializada y revisión cardiovascular,"Efectivo, Tarjeta, Transferencia",Sí,No incluye electrocardiograma
+COS003,Consulta,Pediatría,ESP003,750,40,Consulta pediátrica y valoración del crecimiento,"Efectivo, Tarjeta",Sí,Menores acompañados por un adulto
+COS004,Consulta,Ginecología,ESP004,900,45,Consulta ginecológica y orientación médica,"Efectivo, Tarjeta",Sí,No incluye estudios
+COS005,Consulta,Dermatología,ESP005,850,40,Valoración dermatológica,"Efectivo, Tarjeta",Sí,Medicamentos no incluidos
+COS006,Consulta,Traumatología,ESP006,950,45,Valoración de lesiones musculares y óseas,"Efectivo, Tarjeta",Sí,Radiografías se cobran aparte
+COS007,Consulta,Nutrición,ESP007,700,60,Evaluación nutricional y plan alimenticio,"Efectivo, Tarjeta",Sí,Incluye plan personalizado
+COS008,Consulta,Psicología,ESP008,800,60,Sesión individual,"Efectivo, Tarjeta",Sí,Terapias posteriores mismo costo
+COS009,Estudio,Biometría Hemática,ESP009,320,15,Toma de muestra,"Efectivo, Tarjeta",No,Ayuno de 8 horas
+COS010,Estudio,Química Sanguínea,ESP009,480,20,Análisis de laboratorio,"Efectivo, Tarjeta",No,Ayuno obligatorio
+COS011,Estudio,Examen General de Orina,ESP009,250,10,Recepción y análisis,"Efectivo, Tarjeta",No,Primera orina del día
+COS012,Imagen,Radiografía Simple,ESP010,550,20,Interpretación médica,"Efectivo, Tarjeta",No,Entrega digital
+COS013,Imagen,Ultrasonido,ESP010,850,30,Estudio e interpretación,"Efectivo, Tarjeta",Sí,Según tipo de estudio
+COS014,Imagen,Tomografía Computarizada,ESP010,2800,45,Estudio e interpretación,"Efectivo, Tarjeta, Transferencia",Sí,Puede requerir medio de contraste
+COS015,Imagen,Resonancia Magnética,ESP010,5200,60,Estudio completo,"Efectivo, Tarjeta, Transferencia",Sí,Requiere cita previa
+COS016,Servicio,Certificado Médico,ESP001,350,20,Expedición del certificado,"Efectivo, Tarjeta",Sí,Debe acudir el paciente
+COS017,Servicio,Curación General,ESP001,450,30,Material básico incluido,"Efectivo, Tarjeta",No,Según valoración médica
+COS018,Servicio,Electrocardiograma,ESP002,650,20,Estudio e interpretación,"Efectivo, Tarjeta",Sí,Puede solicitarlo cualquier especialista

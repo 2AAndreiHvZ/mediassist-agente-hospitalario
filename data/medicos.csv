@@ -1,0 +1,21 @@
+﻿ID_Medico,Nombre,Apellido_Paterno,Apellido_Materno,Nombre_Completo,ID_Especialidad,Especialidad,Consultorio,Telefono_Interno,Correo,Estado
+MED001,Juan,Pérez,Ramírez,Dr. Juan Pérez Ramírez,ESP001,Medicina General,C-101,2101,juan.perez@mediassist.mx,Disponible
+MED002,Laura,González,Soto,Dra. Laura González Soto,ESP001,Medicina General,C-102,2102,laura.gonzalez@mediassist.mx,Disponible
+MED003,Carlos,Hernández,López,Dr. Carlos Hernández López,ESP002,Cardiología,C-201,2201,carlos.hernandez@mediassist.mx,Disponible
+MED004,Mariana,Torres,Ruiz,Dra. Mariana Torres Ruiz,ESP002,Cardiología,C-202,2202,mariana.torres@mediassist.mx,Disponible
+MED005,Sofía,Martínez,Díaz,Dra. Sofía Martínez Díaz,ESP003,Pediatría,C-203,2301,sofia.martinez@mediassist.mx,Disponible
+MED006,Ricardo,Sánchez,Morales,Dr. Ricardo Sánchez Morales,ESP003,Pediatría,C-204,2302,ricardo.sanchez@mediassist.mx,Vacaciones
+MED007,Fernanda,Navarro,Cruz,Dra. Fernanda Navarro Cruz,ESP004,Ginecología,C-301,2401,fernanda.navarro@mediassist.mx,Disponible
+MED008,Gabriela,Ortega,Flores,Dra. Gabriela Ortega Flores,ESP004,Ginecología,C-302,2402,gabriela.ortega@mediassist.mx,Disponible
+MED009,Luis,Castillo,Romero,Dr. Luis Castillo Romero,ESP005,Dermatología,C-303,2501,luis.castillo@mediassist.mx,Disponible
+MED010,Patricia,Mendoza,Vargas,Dra. Patricia Mendoza Vargas,ESP005,Dermatología,C-304,2502,patricia.mendoza@mediassist.mx,Disponible
+MED011,Miguel,Ramírez,Salas,Dr. Miguel Ramírez Salas,ESP006,Traumatología,C-205,2601,miguel.ramirez@mediassist.mx,Disponible
+MED012,Eduardo,Flores,Herrera,Dr. Eduardo Flores Herrera,ESP006,Traumatología,C-206,2602,eduardo.flores@mediassist.mx,Cirugía
+MED013,Ana,Morales,Vega,Dra. Ana Morales Vega,ESP007,Nutrición,C-401,2701,ana.morales@mediassist.mx,Disponible
+MED014,Daniela,Rojas,Campos,Dra. Daniela Rojas Campos,ESP007,Nutrición,C-402,2702,daniela.rojas@mediassist.mx,Disponible
+MED015,José,Gutiérrez,Núñez,Dr. José Gutiérrez Núñez,ESP008,Psicología,C-403,2801,jose.gutierrez@mediassist.mx,Disponible
+MED016,Karla,Silva,Pineda,Dra. Karla Silva Pineda,ESP008,Psicología,C-404,2802,karla.silva@mediassist.mx,Disponible
+MED017,Alberto,Domínguez,Reyes,Dr. Alberto Domínguez Reyes,ESP009,Laboratorio Clínico,LAB-01,2901,alberto.dominguez@mediassist.mx,Disponible
+MED018,Mónica,Cabrera,León,Dra. Mónica Cabrera León,ESP009,Laboratorio Clínico,LAB-02,2902,monica.cabrera@mediassist.mx,Disponible
+MED019,Héctor,Aguilar,Méndez,Dr. Héctor Aguilar Méndez,ESP010,Radiología e Imagen,IMG-01,3001,hector.aguilar@mediassist.mx,Disponible
+MED020,Verónica,Salazar,Peña,Dra. Verónica Salazar Peña,ESP010,Radiología e Imagen,IMG-02,3002,veronica.salazar@mediassist.mx,Disponible

@@ -36,6 +36,7 @@ Respuesta natural al usuario
 
 - **Python / FastAPI** — backend y exposición de endpoints REST sobre los datos del hospital.
 - **Pandas / OpenPyXL** — lectura y procesamiento del archivo Excel con la base de datos del hospital.
+> Los datos del hospital se procesan con **pandas**, la misma librería estándar para leer tanto Excel como CSV. En `data/` se incluyen tanto el archivo Excel original como una exportación en **CSV** de cada tabla (`medicos.csv`, `costos.csv`, `estudios.csv`, `preguntas_frecuentes.csv`), para dejar disponible el formato de documento explícitamente solicitado por el reto.
 - **n8n Cloud** — orquestación del agente (AI Agent, memoria conversacional, Tools).
 - **Google Gemini** — modelo de lenguaje que interpreta la intención del usuario y genera las respuestas.
 - **React + Vite** — interfaz de usuario del chat y del formulario de citas.

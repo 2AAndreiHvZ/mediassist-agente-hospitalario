@@ -1,0 +1,9 @@
+﻿ID_Estudio,Nombre_Estudio,Categoria,Requiere_Ayuno,Horas_Ayuno,Preparacion,Duracion_Min,Requiere_Orden_Medica,Entrega_Resultados,Recomendaciones,Contraindicaciones,Documentos_Necesarios
+EST001,Biometría Hemática,Laboratorio,No,0,No requiere preparación especial.,15,No,24 horas,Mantenerse hidratado.,Ninguna.,Identificación oficial.
+EST002,Química Sanguínea,Laboratorio,Sí,8,"Ayuno de 8 horas, solo agua natural.",20,No,24 horas,No consumir alcohol 24 horas antes.,Ninguna.,Identificación oficial.
+EST003,Examen General de Orina,Laboratorio,No,0,Llevar muestra de la primera orina del día.,10,No,24 horas,Utilizar recipiente estéril.,Ninguna.,Identificación oficial.
+EST004,Radiografía Simple,Imagenología,No,0,Retirar objetos metálicos de la zona a estudiar.,20,Sí,1 hora,Usar ropa cómoda.,Embarazo (informar al personal).,Identificación y orden médica.
+EST005,Ultrasonido Abdominal,Imagenología,Sí,6,Ayuno de 6 horas y acudir con vejiga llena si se indica.,30,Sí,2 horas,Llegar 15 minutos antes.,Ninguna.,Identificación y orden médica.
+EST006,Tomografía Computarizada,Imagenología,Sí,6,Ayuno y posible aplicación de medio de contraste.,45,Sí,24 horas,Informar alergias al contraste.,Embarazo y alergia al contraste.,"Identificación, orden médica y estudios previos si existen."
+EST007,Resonancia Magnética,Imagenología,No,0,Retirar cualquier objeto metálico antes del estudio.,60,Sí,48 horas,Llegar 30 minutos antes.,"Marcapasos, implantes metálicos no compatibles y claustrofobia severa.","Identificación, orden médica y estudios previos."
+EST008,Electrocardiograma,Cardiología,No,0,Evitar cremas o lociones en el pecho el día del estudio.,20,Sí,Inmediata,Vestir ropa cómoda.,Ninguna.,Identificación y orden médica.
